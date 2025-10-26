@@ -1,0 +1,62 @@
+    Checking hello-dioxus v0.1.0 (/home/tatsu7468/program/hello/hello-dioxus)
+error: Expected Ident or Expression
+   --> src/components/work_log_form.rs:38:5
+    |
+ 38 | /     rsx! {
+ 39 | |         div { class: "container mx-auto p-6",
+ 40 | |             div { class: "flex justify-between items-center mb-6",
+ 41 | |                 h1 { class: "text-3xl font-bold", "工数管理" }
+...   |
+301 | |     }
+    | |_____^
+    |
+    = note: this error originates in the macro `rsx` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error: Expected Ident or Expression
+   --> src/components/status_dashboard.rs:27:5
+    |
+ 27 | /     rsx! {
+ 28 | |         div {
+ 29 | |             class: "p-4 hover:bg-gray-50",
+...   |
+103 | |     }
+    | |_____^
+    |
+    = note: this error originates in the macro `rsx` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error: Expected Ident or Expression
+   --> src/components/status_dashboard.rs:131:5
+    |
+131 | /     rsx! {
+132 | |         div {
+133 | |             class: "bg-white shadow-md rounded p-4 hover:shadow-lg cursor-pointer",
+134 | |             onclick: move |_| {
+...   |
+175 | |     }
+    | |_____^
+    |
+    = note: this error originates in the macro `rsx` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error: Expected Ident or Expression
+   --> src/components/skill_map.rs:67:5
+    |
+ 67 | /     rsx! {
+ 68 | |         div { class: "container mx-auto p-6",
+ 69 | |             div { class: "flex justify-between items-center mb-6",
+ 70 | |                 h1 { class: "text-3xl font-bold", "スキルマップ" }
+...   |
+214 | |     }
+    | |_____^
+    |
+    = note: this error originates in the macro `rsx` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unused import: `crate::server::db::DB_POOL`
+ --> src/server/api.rs:2:5
+  |
+2 | use crate::server::db::DB_POOL;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` on by default
+
+warning: `hello-dioxus` (bin "hello-dioxus") generated 1 warning
+error: could not compile `hello-dioxus` (bin "hello-dioxus") due to 4 previous errors; 1 warning emitted
